@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [0416-partition-equal-subset-sum](https://github.com/anayduggal22/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/anayduggal22/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/anayduggal22/LeetCode/tree/master/0455-assign-cookies) |
+| [0474-ones-and-zeroes](https://github.com/anayduggal22/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0493-reverse-pairs](https://github.com/anayduggal22/LeetCode/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/anayduggal22/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/anayduggal22/LeetCode/tree/master/0518-coin-change-ii) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [0115-distinct-subsequences](https://github.com/anayduggal22/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/anayduggal22/LeetCode/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/anayduggal22/LeetCode/tree/master/0132-palindrome-partitioning-ii) |
+| [0474-ones-and-zeroes](https://github.com/anayduggal22/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/anayduggal22/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/anayduggal22/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/anayduggal22/LeetCode/tree/master/0678-valid-parenthesis-string) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [0410-split-array-largest-sum](https://github.com/anayduggal22/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/anayduggal22/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/anayduggal22/LeetCode/tree/master/0435-non-overlapping-intervals) |
+| [0474-ones-and-zeroes](https://github.com/anayduggal22/LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/anayduggal22/LeetCode/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/anayduggal22/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/anayduggal22/LeetCode/tree/master/0518-coin-change-ii) |
@@ -491,4 +494,12 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/anayduggal22/LeetCode/tree/master/0686-repeated-string-match) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/anayduggal22/LeetCode/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/anayduggal22/LeetCode/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
