@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [0216-combination-sum-iii](https://github.com/anayduggal22/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anayduggal22/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/anayduggal22/LeetCode/tree/master/0275-h-index-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/anayduggal22/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/anayduggal22/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/anayduggal22/LeetCode/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/anayduggal22/LeetCode/tree/master/0322-coin-change) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [0162-find-peak-element](https://github.com/anayduggal22/LeetCode/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anayduggal22/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/anayduggal22/LeetCode/tree/master/0275-h-index-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/anayduggal22/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/anayduggal22/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/anayduggal22/LeetCode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anayduggal22/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/anayduggal22/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/anayduggal22/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/anayduggal22/LeetCode/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/anayduggal22/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/anayduggal22/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/anayduggal22/LeetCode/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/anayduggal22/LeetCode/tree/master/0322-coin-change) |
@@ -454,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 ## Longest Increasing Subsequence
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/anayduggal22/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/anayduggal22/LeetCode/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Enumeration
 |  |
