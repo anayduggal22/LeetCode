@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/anayduggal22/LeetCode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/anayduggal22/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/anayduggal22/LeetCode/tree/master/1901-find-a-peak-element-ii) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/anayduggal22/LeetCode/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2249-count-lattice-points-inside-a-circle](https://github.com/anayduggal22/LeetCode/tree/master/2249-count-lattice-points-inside-a-circle) |
 | [2540-minimum-common-value](https://github.com/anayduggal22/LeetCode/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/anayduggal22/LeetCode/tree/master/2553-separate-the-digits-in-an-array) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [1463-cherry-pickup-ii](https://github.com/anayduggal22/LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/anayduggal22/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/anayduggal22/LeetCode/tree/master/1901-find-a-peak-element-ii) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/anayduggal22/LeetCode/tree/master/1937-maximum-number-of-points-with-cost) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -312,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview - Solved By Anay 
 | [1463-cherry-pickup-ii](https://github.com/anayduggal22/LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/anayduggal22/LeetCode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/anayduggal22/LeetCode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/anayduggal22/LeetCode/tree/master/1937-maximum-number-of-points-with-cost) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/anayduggal22/LeetCode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
